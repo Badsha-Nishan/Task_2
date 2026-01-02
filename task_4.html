@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>task_4</title>
+    <style>
+      nav {
+        text-align: right;
+        margin-top: 30px;
+        margin-right: 100px;
+      }
+      nav > a {
+        margin-left: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        background-color: dodgerblue;
+        padding: 12px 20px;
+        border-radius: 10px;
+        color: white;
+      }
+      nav > a:hover {
+        background-color: blue;
+      }
+      .hero > h1 {
+        background-color: chocolate;
+        color: white;
+      }
+      .hero > img {
+        width: 300px;
+        height: auto;
+        border: 1px solid #222;
+      }
+      .some_image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        flex-direction: column;
+      }
+      .some_image > h2 {
+        color: red;
+        text-align: center;
+      }
+      .some_image > img {
+        border-radius: 10px;
+        width: 300px;
+        height: auto;
+        border: 3px solid black;
+        box-shadow: 0 0 15px 3px rgb(170, 169, 169);
+      }
+      button {
+        background-color: burlywood;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 10px;
+        cursor: pointer;
+        color: #fff;
+        margin-bottom: 30px;
+      }
+      button:hover {
+        color: rgb(18, 246, 18);
+        background-color: darkgrey;
+      }
+    </style>
+  </head>
+  <body>
+    <nav><a href="#">Home</a><a href="#">Gallery</a><a href="#">About</a></nav>
+    <header>
+      <main>
+        <section>
+          <div class="hero">
+            <h1>My favorite fruit is Mango</h1>
+            <img src="/mango.jpg" />
+          </div>
+          <div class="some_image">
+            <h2>Some Healthy Fruits</h2>
+            <img src="/nuts.webp" />
+            <img src="/orange.jpg" />
+            <button>Click Me!</button>
+          </div>
+        </section>
+      </main>
+    </header>
+  </body>
+</html>
